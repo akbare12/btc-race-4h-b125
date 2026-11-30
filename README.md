@@ -23,4 +23,10 @@
 
 ## Grade-local
 
-- Pending — see grade log after first run.
+- Commit `f3658226934ddad0e84683e718c310b0444a1dda`
+- Net PnL **+$12.712801**, 23 trades, win rate 9.09%, max drawdown 0.76%,
+  0 rejected, fees $2.025497 (at 2x fees still +$10.683132)
+- Guardrails met (trades ok, symbols ok, drawdown ok), status finished
+- L1 regrade reproduced byte for byte
+- action_log_sha256
+  `84f26154f15016a183d2086597c1c8febbf665756e329393af263213e6ee4ff8`
